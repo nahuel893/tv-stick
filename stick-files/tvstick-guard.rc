@@ -1,0 +1,11 @@
+# Boot guard. Started with the late_start class, which init launches once /data is mounted,
+# independently of whether the Android framework finishes booting.
+# Installed at /system/etc/init/tvstick-guard.rc (overlay layer, not the original image).
+# If the script is missing (for example after a factory reset) the service exits and stays down.
+
+service tvstick-guard /system/bin/sh /data/local/tvstick/guard.sh
+    class late_start
+    user root
+    group root shell inet
+    oneshot
+    seclabel u:r:su:s0

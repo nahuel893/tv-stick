@@ -1,0 +1,422 @@
+acd6e000-acd70000 r--p 00000000 fd:01 77                                 /vendor/bin/hw/android.hardware.audio@2.0-service
+acd70000-acd71000 r-xp 00002000 fd:01 77                                 /vendor/bin/hw/android.hardware.audio@2.0-service
+acd71000-acd72000 r--p 00003000 fd:01 77                                 /vendor/bin/hw/android.hardware.audio@2.0-service
+f3952000-f3953000 ---p 00000000 00:00 0 
+f3953000-f3a52000 rw-p 00000000 00:00 0 
+f3a52000-f3a54000 ---p 00000000 00:00 0 
+f3a54000-f3b53000 rw-p 00000000 00:00 0 
+f3b53000-f3b55000 ---p 00000000 00:00 0 
+f3b55000-f3c54000 rw-p 00000000 00:00 0 
+f3c54000-f3c55000 ---p 00000000 00:00 0 
+f3c55000-f3c58000 r--p 00000000 fd:01 573                                /vendor/lib/hw/audio.r_submix.default.so
+f3c58000-f3c5c000 r-xp 00003000 fd:01 573                                /vendor/lib/hw/audio.r_submix.default.so
+f3c5c000-f3c5d000 rw-p 00007000 fd:01 573                                /vendor/lib/hw/audio.r_submix.default.so
+f3c5d000-f3c5e000 r--p 00008000 fd:01 573                                /vendor/lib/hw/audio.r_submix.default.so
+f3c5e000-f3c5f000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f3cba000-f3cbc000 r--p 00000000 fd:01 636                                /vendor/lib/libnbaio_mono.so
+f3cbc000-f3cbd000 r-xp 00002000 fd:01 636                                /vendor/lib/libnbaio_mono.so
+f3cbd000-f3cbe000 rw-p 00003000 fd:01 636                                /vendor/lib/libnbaio_mono.so
+f3cbe000-f3cbf000 r--p 00004000 fd:01 636                                /vendor/lib/libnbaio_mono.so
+f3cc7000-f3cc9000 r--p 00000000 fd:01 593                                /vendor/lib/libalsautils.so
+f3cc9000-f3ccb000 r-xp 00002000 fd:01 593                                /vendor/lib/libalsautils.so
+f3ccb000-f3ccc000 rw-p 00004000 fd:01 593                                /vendor/lib/libalsautils.so
+f3ccc000-f3ccd000 r--p 00005000 fd:01 593                                /vendor/lib/libalsautils.so
+f3d0e000-f3d10000 r--p 00000000 fd:01 574                                /vendor/lib/hw/audio.usb.default.so
+f3d10000-f3d12000 r-xp 00002000 fd:01 574                                /vendor/lib/hw/audio.usb.default.so
+f3d12000-f3d13000 rw-p 00004000 fd:01 574                                /vendor/lib/hw/audio.usb.default.so
+f3d13000-f3d14000 r--p 00005000 fd:01 574                                /vendor/lib/hw/audio.usb.default.so
+f3d41000-f3d58000 r--p 00000000 fd:00 2439                               /system/lib/vndk-29/libprotobuf-cpp-lite.so
+f3d58000-f3d70000 r-xp 00017000 fd:00 2439                               /system/lib/vndk-29/libprotobuf-cpp-lite.so
+f3d70000-f3d71000 rw-p 0002f000 fd:00 2439                               /system/lib/vndk-29/libprotobuf-cpp-lite.so
+f3d71000-f3d72000 r--p 00030000 fd:00 2439                               /system/lib/vndk-29/libprotobuf-cpp-lite.so
+f3d72000-f3d73000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f3dae000-f3dea000 r--p 00000000 fd:01 681                                /vendor/lib/libwebrtc_audio_preprocessing.so
+f3dea000-f3e6d000 r-xp 0003c000 fd:01 681                                /vendor/lib/libwebrtc_audio_preprocessing.so
+f3e6d000-f3e6e000 rw-p 000bf000 fd:01 681                                /vendor/lib/libwebrtc_audio_preprocessing.so
+f3e6e000-f3e71000 r--p 000c0000 fd:01 681                                /vendor/lib/libwebrtc_audio_preprocessing.so
+f3e71000-f3e72000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f3eb9000-f3eba000 r--p 00000000 fd:01 701                                /vendor/lib/soundfx/libaudiopreprocessing.so
+f3eba000-f3ebd000 r-xp 00001000 fd:01 701                                /vendor/lib/soundfx/libaudiopreprocessing.so
+f3ebd000-f3ebe000 rw-p 00004000 fd:01 701                                /vendor/lib/soundfx/libaudiopreprocessing.so
+f3ebe000-f3ebf000 r--p 00005000 fd:01 701                                /vendor/lib/soundfx/libaudiopreprocessing.so
+f3ebf000-f3ec0000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f3eef000-f3ef1000 r--p 00000000 fd:01 704                                /vendor/lib/soundfx/libdynproc.so
+f3ef1000-f3ef9000 r-xp 00002000 fd:01 704                                /vendor/lib/soundfx/libdynproc.so
+f3ef9000-f3efa000 rw-p 0000a000 fd:01 704                                /vendor/lib/soundfx/libdynproc.so
+f3efa000-f3efb000 r--p 0000b000 fd:01 704                                /vendor/lib/soundfx/libdynproc.so
+f3f2e000-f3f2f000 r--p 00000000 fd:01 706                                /vendor/lib/soundfx/libldnhncr.so
+f3f2f000-f3f30000 r-xp 00001000 fd:01 706                                /vendor/lib/soundfx/libldnhncr.so
+f3f30000-f3f31000 rw-p 00002000 fd:01 706                                /vendor/lib/soundfx/libldnhncr.so
+f3f31000-f3f32000 r--p 00003000 fd:01 706                                /vendor/lib/soundfx/libldnhncr.so
+f3f57000-f3f58000 r--p 00000000 fd:01 703                                /vendor/lib/soundfx/libdownmix.so
+f3f58000-f3f59000 r-xp 00001000 fd:01 703                                /vendor/lib/soundfx/libdownmix.so
+f3f59000-f3f5a000 rw-p 00002000 fd:01 703                                /vendor/lib/soundfx/libdownmix.so
+f3f5a000-f3f5b000 r--p 00003000 fd:01 703                                /vendor/lib/soundfx/libdownmix.so
+f3f9b000-f3f9d000 r--p 00000000 fd:01 708                                /vendor/lib/soundfx/libvisualizer.so
+f3f9d000-f3fa0000 r-xp 00002000 fd:01 708                                /vendor/lib/soundfx/libvisualizer.so
+f3fa0000-f3fa1000 rw-p 00005000 fd:01 708                                /vendor/lib/soundfx/libvisualizer.so
+f3fa1000-f3fa2000 r--p 00006000 fd:01 708                                /vendor/lib/soundfx/libvisualizer.so
+f3fa2000-f3fa3000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f3fc9000-f3fcb000 r--p 00000000 fd:01 707                                /vendor/lib/soundfx/libreverbwrapper.so
+f3fcb000-f3fd0000 r-xp 00002000 fd:01 707                                /vendor/lib/soundfx/libreverbwrapper.so
+f3fd0000-f3fd1000 rw-p 00007000 fd:01 707                                /vendor/lib/soundfx/libreverbwrapper.so
+f3fd1000-f3fd2000 r--p 00008000 fd:01 707                                /vendor/lib/soundfx/libreverbwrapper.so
+f4002000-f4005000 r--p 00000000 fd:01 702                                /vendor/lib/soundfx/libbundlewrapper.so
+f4005000-f4012000 r-xp 00003000 fd:01 702                                /vendor/lib/soundfx/libbundlewrapper.so
+f4012000-f4013000 rw-p 00010000 fd:01 702                                /vendor/lib/soundfx/libbundlewrapper.so
+f4013000-f4014000 r--p 00011000 fd:01 702                                /vendor/lib/soundfx/libbundlewrapper.so
+f4014000-f4015000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f404e000-f4054000 r--p 00000000 fd:00 2397                               /system/lib/vndk-29/libaudioutils.so
+f4054000-f405d000 r-xp 00006000 fd:00 2397                               /system/lib/vndk-29/libaudioutils.so
+f405d000-f405e000 rw-p 0000f000 fd:00 2397                               /system/lib/vndk-29/libaudioutils.so
+f405e000-f405f000 r--p 00010000 fd:00 2397                               /system/lib/vndk-29/libaudioutils.so
+f40b8000-f40b9000 r--p 00000000 fd:00 2396                               /system/lib/vndk-29/libaudioroute.so
+f40b9000-f40bb000 r-xp 00001000 fd:00 2396                               /system/lib/vndk-29/libaudioroute.so
+f40bb000-f40bc000 rw-p 00003000 fd:00 2396                               /system/lib/vndk-29/libaudioroute.so
+f40bc000-f40bd000 r--p 00004000 fd:00 2396                               /system/lib/vndk-29/libaudioroute.so
+f40d3000-f40d5000 r--p 00000000 fd:00 2444                               /system/lib/vndk-29/libspeexresampler.so
+f40d5000-f40d7000 r-xp 00002000 fd:00 2444                               /system/lib/vndk-29/libspeexresampler.so
+f40d7000-f40d8000 rw-p 00004000 fd:00 2444                               /system/lib/vndk-29/libspeexresampler.so
+f40d8000-f40d9000 r--p 00005000 fd:00 2444                               /system/lib/vndk-29/libspeexresampler.so
+f410f000-f4113000 r--p 00000000 fd:01 571                                /vendor/lib/hw/audio.primary.cupid.so
+f4113000-f411b000 r-xp 00004000 fd:01 571                                /vendor/lib/hw/audio.primary.cupid.so
+f411b000-f411c000 rw-p 0000c000 fd:01 571                                /vendor/lib/hw/audio.primary.cupid.so
+f411c000-f411d000 r--p 0000d000 fd:01 571                                /vendor/lib/hw/audio.primary.cupid.so
+f411d000-f411e000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f4163000-f4166000 r--p 00000000 fd:01 673                                /vendor/lib/libtinyalsa_audio.so
+f4166000-f416b000 r-xp 00003000 fd:01 673                                /vendor/lib/libtinyalsa_audio.so
+f416b000-f416c000 rw-p 00008000 fd:01 673                                /vendor/lib/libtinyalsa_audio.so
+f416c000-f416d000 r--p 00009000 fd:01 673                                /vendor/lib/libtinyalsa_audio.so
+f416d000-f416e000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f419e000-f41a1000 r--p 00000000 fd:00 2413                               /system/lib/vndk-29/libexpat.so
+f41a1000-f41b4000 r-xp 00003000 fd:00 2413                               /system/lib/vndk-29/libexpat.so
+f41b4000-f41b5000 rw-p 00016000 fd:00 2413                               /system/lib/vndk-29/libexpat.so
+f41b5000-f41b7000 r--p 00017000 fd:00 2413                               /system/lib/vndk-29/libexpat.so
+f41e3000-f41e4000 ---p 00000000 00:00 0 
+f41e4000-f42e3000 rw-p 00000000 00:00 0 
+f42e3000-f42e4000 ---p 00000000 00:00 0 
+f42e4000-f42e7000 r--p 00000000 fd:01 585                                /vendor/lib/hw/sound_trigger.primary.cupid.so
+f42e7000-f42ea000 r-xp 00003000 fd:01 585                                /vendor/lib/hw/sound_trigger.primary.cupid.so
+f42ea000-f42eb000 rw-p 00006000 fd:01 585                                /vendor/lib/hw/sound_trigger.primary.cupid.so
+f42eb000-f42ec000 r--p 00007000 fd:01 585                                /vendor/lib/hw/sound_trigger.primary.cupid.so
+f42ec000-f42ed000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f4307000-f4309000 r--p 00000000 fd:00 2454                               /system/lib/vndk-29/libtinyalsa.so
+f4309000-f430c000 r-xp 00002000 fd:00 2454                               /system/lib/vndk-29/libtinyalsa.so
+f430c000-f430d000 rw-p 00005000 fd:00 2454                               /system/lib/vndk-29/libtinyalsa.so
+f430d000-f430e000 r--p 00006000 fd:00 2454                               /system/lib/vndk-29/libtinyalsa.so
+f434b000-f434d000 r--p 00000000 fd:01 569                                /vendor/lib/hw/android.hardware.soundtrigger@2.0-impl.so
+f434d000-f434f000 r-xp 00002000 fd:01 569                                /vendor/lib/hw/android.hardware.soundtrigger@2.0-impl.so
+f434f000-f4350000 rw-p 00004000 fd:01 569                                /vendor/lib/hw/android.hardware.soundtrigger@2.0-impl.so
+f4350000-f4351000 r--p 00005000 fd:01 569                                /vendor/lib/hw/android.hardware.soundtrigger@2.0-impl.so
+f4351000-f4352000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f4396000-f4399000 r--p 00000000 fd:00 2355                               /system/lib/vndk-29/android.hardware.soundtrigger@2.0-core.so
+f4399000-f439b000 r-xp 00003000 fd:00 2355                               /system/lib/vndk-29/android.hardware.soundtrigger@2.0-core.so
+f439b000-f439c000 rw-p 00005000 fd:00 2355                               /system/lib/vndk-29/android.hardware.soundtrigger@2.0-core.so
+f439c000-f439d000 r--p 00006000 fd:00 2355                               /system/lib/vndk-29/android.hardware.soundtrigger@2.0-core.so
+f43c3000-f43c8000 r--p 00000000 fd:00 2455                               /system/lib/vndk-29/libtinyxml2.so
+f43c8000-f43ce000 r-xp 00005000 fd:00 2455                               /system/lib/vndk-29/libtinyxml2.so
+f43ce000-f43cf000 rw-p 0000b000 fd:00 2455                               /system/lib/vndk-29/libtinyxml2.so
+f43cf000-f43d0000 r--p 0000c000 fd:00 2455                               /system/lib/vndk-29/libtinyxml2.so
+f4401000-f440b000 r--p 00000000 fd:00 2471                               /system/lib/vndk-sp-29/android.hidl.memory@1.0.so
+f440b000-f4418000 r-xp 0000a000 fd:00 2471                               /system/lib/vndk-sp-29/android.hidl.memory@1.0.so
+f4418000-f4419000 rw-p 00017000 fd:00 2471                               /system/lib/vndk-sp-29/android.hidl.memory@1.0.so
+f4419000-f441b000 r--p 00018000 fd:00 2471                               /system/lib/vndk-sp-29/android.hidl.memory@1.0.so
+f445a000-f445d000 r--p 00000000 fd:00 2488                               /system/lib/vndk-sp-29/libhidlmemory.so
+f445d000-f445e000 r-xp 00003000 fd:00 2488                               /system/lib/vndk-sp-29/libhidlmemory.so
+f445e000-f445f000 rw-p 00004000 fd:00 2488                               /system/lib/vndk-sp-29/libhidlmemory.so
+f445f000-f4460000 r--p 00005000 fd:00 2488                               /system/lib/vndk-sp-29/libhidlmemory.so
+f4460000-f4461000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f448b000-f44ac000 r--p 00000000 fd:01 557                                /vendor/lib/hw/android.hardware.audio.effect@5.0-impl.so
+f44ac000-f44ba000 r-xp 00021000 fd:01 557                                /vendor/lib/hw/android.hardware.audio.effect@5.0-impl.so
+f44ba000-f44bb000 rw-p 0002f000 fd:01 557                                /vendor/lib/hw/android.hardware.audio.effect@5.0-impl.so
+f44bb000-f44bf000 r--p 00030000 fd:01 557                                /vendor/lib/hw/android.hardware.audio.effect@5.0-impl.so
+f44bf000-f44c0000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f44e8000-f44ea000 r--p 00000000 fd:01 626                                /vendor/lib/libeffectsconfig.so
+f44ea000-f44ec000 r-xp 00002000 fd:01 626                                /vendor/lib/libeffectsconfig.so
+f44ec000-f44ed000 rw-p 00004000 fd:01 626                                /vendor/lib/libeffectsconfig.so
+f44ed000-f44ee000 r--p 00005000 fd:01 626                                /vendor/lib/libeffectsconfig.so
+f4523000-f452a000 r--p 00000000 fd:00 2470                               /system/lib/vndk-sp-29/android.hidl.memory.token@1.0.so
+f452a000-f4530000 r-xp 00007000 fd:00 2470                               /system/lib/vndk-sp-29/android.hidl.memory.token@1.0.so
+f4530000-f4531000 rw-p 0000d000 fd:00 2470                               /system/lib/vndk-sp-29/android.hidl.memory.token@1.0.so
+f4531000-f4532000 r--p 0000e000 fd:00 2470                               /system/lib/vndk-sp-29/android.hidl.memory.token@1.0.so
+f4569000-f456b000 r--p 00000000 fd:01 625                                /vendor/lib/libeffects.so
+f456b000-f456e000 r-xp 00002000 fd:01 625                                /vendor/lib/libeffects.so
+f456e000-f456f000 rw-p 00005000 fd:01 625                                /vendor/lib/libeffects.so
+f456f000-f4570000 r--p 00006000 fd:01 625                                /vendor/lib/libeffects.so
+f4570000-f4571000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f4599000-f459a000 ---p 00000000 00:00 0 
+f459a000-f4699000 rw-p 00000000 00:00 0 
+f4699000-f469b000 ---p 00000000 00:00 0 
+f469b000-f479a000 rw-p 00000000 00:00 0 
+f479a000-f479b000 ---p 00000000 00:00 0 
+f479b000-f479d000 r--p 00000000 fd:01 542                                /vendor/lib/android.hardware.audio.common@5.0-util.so
+f479d000-f479e000 r-xp 00002000 fd:01 542                                /vendor/lib/android.hardware.audio.common@5.0-util.so
+f479e000-f479f000 rw-p 00003000 fd:01 542                                /vendor/lib/android.hardware.audio.common@5.0-util.so
+f479f000-f47a0000 r--p 00004000 fd:01 542                                /vendor/lib/android.hardware.audio.common@5.0-util.so
+f47cf000-f47d1000 r--p 00000000 fd:00 2414                               /system/lib/vndk-29/libfmq.so
+f47d1000-f47d3000 r-xp 00002000 fd:00 2414                               /system/lib/vndk-29/libfmq.so
+f47d3000-f47d4000 rw-p 00004000 fd:00 2414                               /system/lib/vndk-29/libfmq.so
+f47d4000-f47d5000 r--p 00005000 fd:00 2414                               /system/lib/vndk-29/libfmq.so
+f4802000-f4803000 ---p 00000000 00:00 0 
+f4803000-f4902000 rw-p 00000000 00:00 0 
+f4902000-f4903000 ---p 00000000 00:00 0 
+f4903000-f4a01000 r--p 00000000 00:10 4610                               /dev/hwbinder
+f4a01000-f4a02000 ---p 00000000 00:00 0 
+f4a02000-f4b01000 rw-p 00000000 00:00 0 
+f4b01000-f4b02000 ---p 00000000 00:00 0 
+f4b02000-f4c00000 r--p 00000000 00:10 1377                               /dev/vndbinder
+f4c00000-f4e00000 rw-p 00000000 00:00 0                                  [anon:libc_malloc]
+f4e50000-f4e52000 r--p 00000000 fd:01 541                                /vendor/lib/android.hardware.audio.common-util.so
+f4e52000-f4e53000 r-xp 00002000 fd:01 541                                /vendor/lib/android.hardware.audio.common-util.so
+f4e53000-f4e54000 rw-p 00003000 fd:01 541                                /vendor/lib/android.hardware.audio.common-util.so
+f4e54000-f4e55000 r--p 00004000 fd:01 541                                /vendor/lib/android.hardware.audio.common-util.so
+f4e55000-f4e56000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f4e89000-f4ea2000 r--p 00000000 fd:01 558                                /vendor/lib/hw/android.hardware.audio@5.0-impl.so
+f4ea2000-f4eb4000 r-xp 00019000 fd:01 558                                /vendor/lib/hw/android.hardware.audio@5.0-impl.so
+f4eb4000-f4eb5000 rw-p 0002b000 fd:01 558                                /vendor/lib/hw/android.hardware.audio@5.0-impl.so
+f4eb5000-f4eb8000 r--p 0002c000 fd:01 558                                /vendor/lib/hw/android.hardware.audio@5.0-impl.so
+f4eb8000-f4eb9000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f4ee4000-f4f48000 rw-p 00000000 00:00 0                                  [anon:linker_alloc]
+f4f48000-f4f70000 r--p 00000000 fd:00 2261                               /system/lib/vndk-29/android.hardware.audio@2.0.so
+f4f70000-f4fca000 r-xp 00028000 fd:00 2261                               /system/lib/vndk-29/android.hardware.audio@2.0.so
+f4fca000-f4fcb000 rw-p 00082000 fd:00 2261                               /system/lib/vndk-29/android.hardware.audio@2.0.so
+f4fcb000-f4fd1000 r--p 00083000 fd:00 2261                               /system/lib/vndk-29/android.hardware.audio@2.0.so
+f501b000-f501c000 r--p 00000000 fd:00 2255                               /system/lib/vndk-29/android.hardware.audio.common@2.0.so
+f501c000-f501d000 r-xp 00001000 fd:00 2255                               /system/lib/vndk-29/android.hardware.audio.common@2.0.so
+f501d000-f501e000 rw-p 00002000 fd:00 2255                               /system/lib/vndk-29/android.hardware.audio.common@2.0.so
+f501e000-f501f000 r--p 00003000 fd:00 2255                               /system/lib/vndk-29/android.hardware.audio.common@2.0.so
+f505b000-f50ae000 r--p 00000000 fd:00 2259                               /system/lib/vndk-29/android.hardware.audio.effect@4.0.so
+f50ae000-f515f000 r-xp 00053000 fd:00 2259                               /system/lib/vndk-29/android.hardware.audio.effect@4.0.so
+f515f000-f5160000 rw-p 00104000 fd:00 2259                               /system/lib/vndk-29/android.hardware.audio.effect@4.0.so
+f5160000-f516c000 r--p 00105000 fd:00 2259                               /system/lib/vndk-29/android.hardware.audio.effect@4.0.so
+f5184000-f51d7000 r--p 00000000 fd:00 2260                               /system/lib/vndk-29/android.hardware.audio.effect@5.0.so
+f51d7000-f5288000 r-xp 00053000 fd:00 2260                               /system/lib/vndk-29/android.hardware.audio.effect@5.0.so
+f5288000-f5289000 rw-p 00104000 fd:00 2260                               /system/lib/vndk-29/android.hardware.audio.effect@5.0.so
+f5289000-f5296000 r--p 00105000 fd:00 2260                               /system/lib/vndk-29/android.hardware.audio.effect@5.0.so
+f52ca000-f5300000 r--p 00000000 fd:00 2483                               /system/lib/vndk-sp-29/libc++.so
+f5300000-f534f000 r-xp 00036000 fd:00 2483                               /system/lib/vndk-sp-29/libc++.so
+f534f000-f5350000 rw-p 00085000 fd:00 2483                               /system/lib/vndk-sp-29/libc++.so
+f5350000-f5355000 r--p 00086000 fd:00 2483                               /system/lib/vndk-sp-29/libc++.so
+f5355000-f5357000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f5393000-f5395000 r--p 00000000 fd:00 2257                               /system/lib/vndk-29/android.hardware.audio.common@5.0.so
+f5395000-f5396000 r-xp 00002000 fd:00 2257                               /system/lib/vndk-29/android.hardware.audio.common@5.0.so
+f5396000-f5397000 rw-p 00003000 fd:00 2257                               /system/lib/vndk-29/android.hardware.audio.common@5.0.so
+f5397000-f5398000 r--p 00004000 fd:00 2257                               /system/lib/vndk-29/android.hardware.audio.common@5.0.so
+f53cf000-f53d9000 r--p 00000000 fd:00 2497                               /system/lib/vndk-sp-29/libutils.so
+f53d9000-f53e2000 r-xp 0000a000 fd:00 2497                               /system/lib/vndk-sp-29/libutils.so
+f53e2000-f53e3000 rw-p 00013000 fd:00 2497                               /system/lib/vndk-sp-29/libutils.so
+f53e3000-f53e4000 r--p 00014000 fd:00 2497                               /system/lib/vndk-sp-29/libutils.so
+f53e4000-f53e5000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f5418000-f541e000 r--p 00000000 fd:00 2479                               /system/lib/vndk-sp-29/libbase.so
+f541e000-f5425000 r-xp 00006000 fd:00 2479                               /system/lib/vndk-sp-29/libbase.so
+f5425000-f5426000 rw-p 0000d000 fd:00 2479                               /system/lib/vndk-sp-29/libbase.so
+f5426000-f5427000 r--p 0000e000 fd:00 2479                               /system/lib/vndk-sp-29/libbase.so
+f5427000-f5428000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f544e000-f5476000 r--p 00000000 fd:00 2398                               /system/lib/vndk-29/libbinder.so
+f5476000-f549a000 r-xp 00028000 fd:00 2398                               /system/lib/vndk-29/libbinder.so
+f549a000-f549b000 rw-p 0004c000 fd:00 2398                               /system/lib/vndk-29/libbinder.so
+f549b000-f54a0000 r--p 0004d000 fd:00 2398                               /system/lib/vndk-29/libbinder.so
+f54a0000-f54a1000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f54e6000-f54e7000 r--p 00000000 fd:00 2217                               /system/lib/libvndksupport.so
+f54e7000-f54e8000 r-xp 00001000 fd:00 2217                               /system/lib/libvndksupport.so
+f54e8000-f54e9000 rw-p 00002000 fd:00 2217                               /system/lib/libvndksupport.so
+f54e9000-f54ea000 r--p 00003000 fd:00 2217                               /system/lib/libvndksupport.so
+f54ea000-f54eb000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f5505000-f5510000 r--p 00000000 fd:00 2270                               /system/lib/vndk-29/android.hardware.bluetooth.a2dp@1.0.so
+f5510000-f551d000 r-xp 0000b000 fd:00 2270                               /system/lib/vndk-29/android.hardware.bluetooth.a2dp@1.0.so
+f551d000-f551e000 rw-p 00018000 fd:00 2270                               /system/lib/vndk-29/android.hardware.bluetooth.a2dp@1.0.so
+f551e000-f5520000 r--p 00019000 fd:00 2270                               /system/lib/vndk-29/android.hardware.bluetooth.a2dp@1.0.so
+f5567000-f5568000 r--p 00000000 fd:00 2489                               /system/lib/vndk-sp-29/libhidltransport.so
+f5568000-f5569000 r-xp 00001000 fd:00 2489                               /system/lib/vndk-sp-29/libhidltransport.so
+f5569000-f556a000 rw-p 00002000 fd:00 2489                               /system/lib/vndk-sp-29/libhidltransport.so
+f556a000-f556b000 r--p 00003000 fd:00 2489                               /system/lib/vndk-sp-29/libhidltransport.so
+f55a8000-f55d2000 r--p 00000000 fd:00 2262                               /system/lib/vndk-29/android.hardware.audio@4.0.so
+f55d2000-f5634000 r-xp 0002a000 fd:00 2262                               /system/lib/vndk-29/android.hardware.audio@4.0.so
+f5634000-f5635000 rw-p 0008c000 fd:00 2262                               /system/lib/vndk-29/android.hardware.audio@4.0.so
+f5635000-f563b000 r--p 0008d000 fd:00 2262                               /system/lib/vndk-29/android.hardware.audio@4.0.so
+f565e000-f565f000 r--p 00000000 fd:00 2486                               /system/lib/vndk-sp-29/libhardware.so
+f565f000-f5660000 r-xp 00001000 fd:00 2486                               /system/lib/vndk-sp-29/libhardware.so
+f5660000-f5661000 rw-p 00002000 fd:00 2486                               /system/lib/vndk-sp-29/libhardware.so
+f5661000-f5662000 r--p 00003000 fd:00 2486                               /system/lib/vndk-sp-29/libhardware.so
+f56a0000-f56a1000 r--p 00000000 fd:00 2481                               /system/lib/vndk-sp-29/libbinderthreadstate.so
+f56a1000-f56a2000 r-xp 00001000 fd:00 2481                               /system/lib/vndk-sp-29/libbinderthreadstate.so
+f56a2000-f56a3000 rw-p 00002000 fd:00 2481                               /system/lib/vndk-sp-29/libbinderthreadstate.so
+f56a3000-f56a4000 r--p 00003000 fd:00 2481                               /system/lib/vndk-sp-29/libbinderthreadstate.so
+f56a4000-f56a5000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f56c9000-f56ca000 r--p 00000000 fd:00 241                                /apex/com.android.runtime/lib/bionic/libdl.so
+f56ca000-f56cb000 r-xp 00001000 fd:00 241                                /apex/com.android.runtime/lib/bionic/libdl.so
+f56cb000-f56cc000 r--p 00002000 fd:00 241                                /apex/com.android.runtime/lib/bionic/libdl.so
+f56cc000-f56cd000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f5713000-f573d000 r--p 00000000 fd:00 2263                               /system/lib/vndk-29/android.hardware.audio@5.0.so
+f573d000-f57a0000 r-xp 0002a000 fd:00 2263                               /system/lib/vndk-29/android.hardware.audio@5.0.so
+f57a0000-f57a1000 rw-p 0008d000 fd:00 2263                               /system/lib/vndk-29/android.hardware.audio@5.0.so
+f57a1000-f57a7000 r--p 0008e000 fd:00 2263                               /system/lib/vndk-29/android.hardware.audio@5.0.so
+f57e4000-f57e5000 r--p 00000000 fd:00 1988                               /system/lib/libdl_android.so
+f57e5000-f57e6000 r-xp 00001000 fd:00 1988                               /system/lib/libdl_android.so
+f57e6000-f57e7000 r--p 00002000 fd:00 1988                               /system/lib/libdl_android.so
+f5821000-f584a000 r--p 00000000 fd:00 240                                /apex/com.android.runtime/lib/bionic/libc.so
+f584a000-f58d1000 r-xp 00029000 fd:00 240                                /apex/com.android.runtime/lib/bionic/libc.so
+f58d1000-f58d3000 rw-p 000b0000 fd:00 240                                /apex/com.android.runtime/lib/bionic/libc.so
+f58d3000-f58d7000 r--p 000b2000 fd:00 240                                /apex/com.android.runtime/lib/bionic/libc.so
+f58d7000-f58da000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f58da000-f58db000 r--p 00000000 00:00 0                                  [anon:.bss]
+f58db000-f58e8000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f5914000-f5918000 r--p 00000000 fd:00 2071                               /system/lib/liblog.so
+f5918000-f5923000 r-xp 00004000 fd:00 2071                               /system/lib/liblog.so
+f5923000-f5924000 rw-p 0000f000 fd:00 2071                               /system/lib/liblog.so
+f5924000-f5925000 r--p 00010000 fd:00 2071                               /system/lib/liblog.so
+f5925000-f5926000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f5969000-f5998000 r--p 00000000 fd:00 2487                               /system/lib/vndk-sp-29/libhidlbase.so
+f5998000-f59e4000 r-xp 0002f000 fd:00 2487                               /system/lib/vndk-sp-29/libhidlbase.so
+f59e4000-f59e5000 rw-p 0007b000 fd:00 2487                               /system/lib/vndk-sp-29/libhidlbase.so
+f59e5000-f59eb000 r--p 0007c000 fd:00 2487                               /system/lib/vndk-sp-29/libhidlbase.so
+f59eb000-f59ec000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f5a1b000-f5a25000 r--p 00000000 fd:00 2358                               /system/lib/vndk-29/android.hardware.soundtrigger@2.2.so
+f5a25000-f5a2e000 r-xp 0000a000 fd:00 2358                               /system/lib/vndk-29/android.hardware.soundtrigger@2.2.so
+f5a2e000-f5a2f000 rw-p 00013000 fd:00 2358                               /system/lib/vndk-29/android.hardware.soundtrigger@2.2.so
+f5a2f000-f5a30000 r--p 00014000 fd:00 2358                               /system/lib/vndk-29/android.hardware.soundtrigger@2.2.so
+f5a6f000-f5aa5000 r--p 00000000 fd:00 1948                               /system/lib/libc++.so
+f5aa5000-f5af4000 r-xp 00036000 fd:00 1948                               /system/lib/libc++.so
+f5af4000-f5af5000 rw-p 00085000 fd:00 1948                               /system/lib/libc++.so
+f5af5000-f5afa000 r--p 00086000 fd:00 1948                               /system/lib/libc++.so
+f5afa000-f5afc000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f5b09000-f5b19000 r--p 00000000 fd:00 2495                               /system/lib/vndk-sp-29/libprocessgroup.so
+f5b19000-f5b33000 r-xp 00010000 fd:00 2495                               /system/lib/vndk-sp-29/libprocessgroup.so
+f5b33000-f5b34000 rw-p 0002a000 fd:00 2495                               /system/lib/vndk-sp-29/libprocessgroup.so
+f5b34000-f5b35000 r--p 0002b000 fd:00 2495                               /system/lib/vndk-sp-29/libprocessgroup.so
+f5b35000-f5b36000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f5b58000-f5b61000 r--p 00000000 fd:00 242                                /apex/com.android.runtime/lib/bionic/libm.so
+f5b61000-f5b78000 r-xp 00009000 fd:00 242                                /apex/com.android.runtime/lib/bionic/libm.so
+f5b78000-f5b79000 rw-p 00020000 fd:00 242                                /apex/com.android.runtime/lib/bionic/libm.so
+f5b79000-f5b7a000 r--p 00021000 fd:00 242                                /apex/com.android.runtime/lib/bionic/libm.so
+f5b7a000-f5b7b000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f5b86000-f5b87000 r--p 00000000 fd:00 1965                               /system/lib/libcgrouprc.so
+f5b87000-f5b88000 r-xp 00001000 fd:00 1965                               /system/lib/libcgrouprc.so
+f5b88000-f5b89000 rw-p 00002000 fd:00 1965                               /system/lib/libcgrouprc.so
+f5b89000-f5b8a000 r--p 00003000 fd:00 1965                               /system/lib/libcgrouprc.so
+f5b8a000-f5b8b000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f5bca000-f5bcb000 r--p 00000000 fd:00 2256                               /system/lib/vndk-29/android.hardware.audio.common@4.0.so
+f5bcb000-f5bcc000 r-xp 00001000 fd:00 2256                               /system/lib/vndk-29/android.hardware.audio.common@4.0.so
+f5bcc000-f5bcd000 rw-p 00002000 fd:00 2256                               /system/lib/vndk-29/android.hardware.audio.common@4.0.so
+f5bcd000-f5bce000 r--p 00003000 fd:00 2256                               /system/lib/vndk-29/android.hardware.audio.common@4.0.so
+f5c02000-f5c03000 r--p 00000000 fd:00 2472                               /system/lib/vndk-sp-29/android.hidl.safe_union@1.0.so
+f5c03000-f5c04000 r-xp 00001000 fd:00 2472                               /system/lib/vndk-sp-29/android.hidl.safe_union@1.0.so
+f5c04000-f5c05000 rw-p 00002000 fd:00 2472                               /system/lib/vndk-sp-29/android.hidl.safe_union@1.0.so
+f5c05000-f5c06000 r--p 00003000 fd:00 2472                               /system/lib/vndk-sp-29/android.hidl.safe_union@1.0.so
+f5c4d000-f5c5c000 r--p 00000000 fd:00 2357                               /system/lib/vndk-29/android.hardware.soundtrigger@2.1.so
+f5c5c000-f5c6c000 r-xp 0000f000 fd:00 2357                               /system/lib/vndk-29/android.hardware.soundtrigger@2.1.so
+f5c6c000-f5c6d000 rw-p 0001f000 fd:00 2357                               /system/lib/vndk-29/android.hardware.soundtrigger@2.1.so
+f5c6d000-f5c6f000 r--p 00020000 fd:00 2357                               /system/lib/vndk-29/android.hardware.soundtrigger@2.1.so
+f5c90000-f5ca2000 r--p 00000000 fd:00 2271                               /system/lib/vndk-29/android.hardware.bluetooth.audio@2.0.so
+f5ca2000-f5cb7000 r-xp 00012000 fd:00 2271                               /system/lib/vndk-29/android.hardware.bluetooth.audio@2.0.so
+f5cb7000-f5cb8000 rw-p 00027000 fd:00 2271                               /system/lib/vndk-29/android.hardware.bluetooth.audio@2.0.so
+f5cb8000-f5cba000 r--p 00028000 fd:00 2271                               /system/lib/vndk-29/android.hardware.bluetooth.audio@2.0.so
+f5cda000-f5cdb000 r--p 00000000 fd:00 2490                               /system/lib/vndk-sp-29/libhwbinder.so
+f5cdb000-f5cdc000 r-xp 00001000 fd:00 2490                               /system/lib/vndk-sp-29/libhwbinder.so
+f5cdc000-f5cdd000 rw-p 00002000 fd:00 2490                               /system/lib/vndk-sp-29/libhwbinder.so
+f5cdd000-f5cde000 r--p 00003000 fd:00 2490                               /system/lib/vndk-sp-29/libhwbinder.so
+f5d07000-f5d13000 r--p 00000000 fd:00 2356                               /system/lib/vndk-29/android.hardware.soundtrigger@2.0.so
+f5d13000-f5d23000 r-xp 0000c000 fd:00 2356                               /system/lib/vndk-29/android.hardware.soundtrigger@2.0.so
+f5d23000-f5d24000 rw-p 0001c000 fd:00 2356                               /system/lib/vndk-29/android.hardware.soundtrigger@2.0.so
+f5d24000-f5d26000 r--p 0001d000 fd:00 2356                               /system/lib/vndk-29/android.hardware.soundtrigger@2.0.so
+f5d6b000-f5d71000 r--p 00000000 fd:00 1930                               /system/lib/libbase.so
+f5d71000-f5d78000 r-xp 00006000 fd:00 1930                               /system/lib/libbase.so
+f5d78000-f5d79000 rw-p 0000d000 fd:00 1930                               /system/lib/libbase.so
+f5d79000-f5d7a000 r--p 0000e000 fd:00 1930                               /system/lib/libbase.so
+f5d7a000-f5d7b000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f5daa000-f5dfd000 r--p 00000000 fd:00 2258                               /system/lib/vndk-29/android.hardware.audio.effect@2.0.so
+f5dfd000-f5eae000 r-xp 00053000 fd:00 2258                               /system/lib/vndk-29/android.hardware.audio.effect@2.0.so
+f5eae000-f5eaf000 rw-p 00104000 fd:00 2258                               /system/lib/vndk-29/android.hardware.audio.effect@2.0.so
+f5eaf000-f5ebc000 r--p 00105000 fd:00 2258                               /system/lib/vndk-29/android.hardware.audio.effect@2.0.so
+f5eed000-f5ef2000 r--p 00000000 fd:00 2485                               /system/lib/vndk-sp-29/libcutils.so
+f5ef2000-f5ef8000 r-xp 00005000 fd:00 2485                               /system/lib/vndk-sp-29/libcutils.so
+f5ef8000-f5ef9000 rw-p 0000b000 fd:00 2485                               /system/lib/vndk-sp-29/libcutils.so
+f5ef9000-f5efa000 r--p 0000c000 fd:00 2485                               /system/lib/vndk-sp-29/libcutils.so
+f5efa000-f5efb000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f5f62000-f5f63000 rw-p 00000000 00:00 0                                  [anon:bionic_alloc_small_objects]
+f5fe4000-f6004000 r--s 00000000 00:10 1177                               /dev/__properties__/u:object_r:default_prop:s0
+f6004000-f6024000 r--s 00000000 00:10 1259                               /dev/__properties__/u:object_r:use_memfd_prop:s0
+f6024000-f6026000 r--p 00000000 fd:00 2111                               /system/lib/libnetd_client.so
+f6026000-f6028000 r-xp 00002000 fd:00 2111                               /system/lib/libnetd_client.so
+f6028000-f6029000 rw-p 00004000 fd:00 2111                               /system/lib/libnetd_client.so
+f6029000-f602a000 r--p 00005000 fd:00 2111                               /system/lib/libnetd_client.so
+f602a000-f602b000 rw-p 00000000 00:00 0                                  [anon:.bss]
+f603c000-f603d000 ---p 00000000 00:00 0 
+f603d000-f6041000 rw-p 00000000 00:00 0                                  [anon:thread signal stack]
+f6041000-f6042000 ---p 00000000 00:00 0 
+f6042000-f6046000 rw-p 00000000 00:00 0                                  [anon:thread signal stack]
+f6046000-f6066000 r--s 00000000 00:10 1146                               /dev/__properties__/u:object_r:audio_hal_prop:s0
+f6066000-f6086000 r--s 00000000 00:10 1226                               /dev/__properties__/u:object_r:log_tag_prop:s0
+f6086000-f60a6000 r--s 00000000 00:10 1227                               /dev/__properties__/u:object_r:logd_prop:s0
+f60a6000-f60c6000 r--s 00000000 00:10 1204                               /dev/__properties__/u:object_r:exported_default_prop:s0
+f60c6000-f60e6000 r--s 00000000 00:10 1221                               /dev/__properties__/u:object_r:heapprofd_prop:s0
+f60e6000-f6106000 r--s 00000000 00:10 1193                               /dev/__properties__/u:object_r:exported2_default_prop:s0
+f6106000-f6126000 r--s 00000000 00:10 1175                               /dev/__properties__/u:object_r:debug_prop:s0
+f6126000-f6146000 r--s 00000000 00:10 1266                               /dev/__properties__/properties_serial
+f6146000-f6150000 r--s 00000000 00:10 1144                               /dev/__properties__/property_info
+f6150000-f6151000 rw-s 00000000 00:05 26414                              /dev/ashmem/MessageQueue (deleted)
+f6151000-f6152000 rw-s 00000000 00:05 26414                              /dev/ashmem/MessageQueue (deleted)
+f6152000-f6153000 rw-s 00000000 00:05 26414                              /dev/ashmem/MessageQueue (deleted)
+f6153000-f6154000 rw-s 00000000 00:05 26413                              /dev/ashmem/MessageQueue (deleted)
+f6154000-f6155000 rw-s 00000000 00:05 26413                              /dev/ashmem/MessageQueue (deleted)
+f6155000-f6156000 rw-s 00000000 00:05 26413                              /dev/ashmem/MessageQueue (deleted)
+f6156000-f6157000 ---p 00000000 00:00 0 
+f6157000-f615b000 rw-p 00000000 00:00 0                                  [anon:thread signal stack]
+f615b000-f615c000 ---p 00000000 00:00 0 
+f615c000-f6160000 rw-p 00000000 00:00 0                                  [anon:thread signal stack]
+f6160000-f6161000 ---p 00000000 00:00 0 
+f6161000-f6165000 rw-p 00000000 00:00 0                                  [anon:thread signal stack]
+f6165000-f6166000 ---p 00000000 00:00 0 
+f6166000-f616a000 rw-p 00000000 00:00 0                                  [anon:thread signal stack]
+f616a000-f616b000 ---p 00000000 00:00 0 
+f616b000-f616f000 rw-p 00000000 00:00 0                                  [anon:thread signal stack]
+f616f000-f618f000 r--s 00000000 00:10 1222                               /dev/__properties__/u:object_r:hwservicemanager_prop:s0
+f618f000-f61af000 r--s 00000000 00:10 1260                               /dev/__properties__/u:object_r:vendor_default_prop:s0
+f61af000-f61b0000 ---p 00000000 00:00 0 
+f61b0000-f61b4000 rw-p 00000000 00:00 0                                  [anon:thread signal stack]
+f61b4000-f6218000 r--p 00000000 00:00 0                                  [anon:linker_alloc]
+f6218000-f621d000 rw-p 00000000 00:00 0                                  [anon:bionic_alloc_small_objects]
+f621d000-f621e000 rw-p 00000000 00:00 0                                  [anon:bionic_alloc_lob]
+f621e000-f6222000 rw-p 00000000 00:00 0                                  [anon:bionic_alloc_small_objects]
+f6222000-f6223000 rw-s 00000000 00:05 26413                              /dev/ashmem/MessageQueue (deleted)
+f6223000-f6287000 r--p 00000000 00:00 0                                  [anon:linker_alloc]
+f6287000-f6288000 rw-p 00000000 00:00 0                                  [anon:bionic_alloc_small_objects]
+f6288000-f6289000 rw-s 00000000 00:05 22357                              /dev/ashmem/MessageQueue (deleted)
+f6289000-f628a000 rw-p 00000000 00:00 0                                  [anon:bionic_alloc_small_objects]
+f628a000-f628b000 rw-s 00000000 00:05 22357                              /dev/ashmem/MessageQueue (deleted)
+f628b000-f628c000 ---p 00000000 00:00 0 
+f628c000-f628f000 rw-p 00000000 00:00 0 
+f628f000-f6290000 ---p 00000000 00:00 0 
+f6290000-f6292000 rw-p 00000000 00:00 0                                  [anon:bionic_alloc_lob]
+f6292000-f6293000 rw-s 00000000 00:05 22357                              /dev/ashmem/MessageQueue (deleted)
+f6293000-f6294000 r--s 00000000 00:10 3168                               /dev/cgroup_info/cgroup.rc
+f6294000-f6295000 rw-p 00000000 00:00 0                                  [anon:bionic_alloc_small_objects]
+f6295000-f62b5000 r--s 00000000 00:10 1204                               /dev/__properties__/u:object_r:exported_default_prop:s0
+f62b5000-f62b6000 rw-p 00000000 00:00 0                                  [anon:bionic_alloc_small_objects]
+f62b6000-f631a000 r--p 00000000 00:00 0                                  [anon:linker_alloc]
+f631a000-f631b000 rw-p 00000000 00:00 0                                  [anon:bionic_alloc_small_objects]
+f631b000-f633b000 r--s 00000000 00:10 1175                               /dev/__properties__/u:object_r:debug_prop:s0
+f633b000-f633c000 ---p 00000000 00:00 0 
+f633c000-f633d000 rw-p 00000000 00:00 0 
+f633d000-f633e000 ---p 00000000 00:00 0 
+f633e000-f635e000 r--s 00000000 00:10 1266                               /dev/__properties__/properties_serial
+f635e000-f635f000 rw-p 00000000 00:00 0                                  [anon:System property context nodes]
+f635f000-f6369000 r--s 00000000 00:10 1144                               /dev/__properties__/property_info
+f6369000-f63cd000 r--p 00000000 00:00 0                                  [anon:linker_alloc]
+f63cd000-f63cf000 rw-p 00000000 00:00 0                                  [anon:bionic_alloc_small_objects]
+f63cf000-f63d0000 r--p 00000000 00:00 0                                  [anon:atexit handlers]
+f63d0000-f63d1000 ---p 00000000 00:00 0 
+f63d1000-f63d5000 rw-p 00000000 00:00 0                                  [anon:thread signal stack]
+f63d5000-f63d6000 rw-p 00000000 00:00 0                                  [anon:arc4random data]
+f63d6000-f63d7000 r--p 00000000 00:00 0                                  [anon:atexit handlers]
+f63d7000-f63d8000 rw-p 00000000 00:00 0                                  [anon:System property context nodes]
+f63d8000-f63d9000 rw-p 00000000 00:00 0                                  [anon:arc4random data]
+f63d9000-f63f6000 r--p 00000000 fd:00 220                                /apex/com.android.runtime/bin/linker
+f63f6000-f648e000 r-xp 0001d000 fd:00 220                                /apex/com.android.runtime/bin/linker
+f648e000-f648f000 rw-p 000b5000 fd:00 220                                /apex/com.android.runtime/bin/linker
+f648f000-f6493000 r--p 000b6000 fd:00 220                                /apex/com.android.runtime/bin/linker
+f6493000-f6499000 rw-p 00000000 00:00 0 
+f6499000-f649a000 r--p 00000000 00:00 0 
+f649a000-f649c000 rw-p 00000000 00:00 0 
+ffe15000-ffe36000 rw-p 00000000 00:00 0                                  [stack]
+ffff0000-ffff1000 r-xp 00000000 00:00 0                                  [vectors]

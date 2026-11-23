@@ -1,0 +1,7 @@
+# Firmware images: 1.1 GB, proprietary vendor code. Kept locally only.
+backup-firmware/
+# Third-party APKs (streaming apps) and suspected malware samples. Kept locally only.
+apks-backup/
+apks-sospechosos/
+# Raw logcat captures: contain network names, hardware addresses and device serials.
+evidence/*.log

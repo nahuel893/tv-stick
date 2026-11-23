@@ -1,0 +1,19 @@
+#!/bin/sh
+# DHCP event handler for the stick's floor 2 (called by busybox udhcpc).
+# Applies the lease by hand: nothing else manages the interface in this mode.
+case "$1" in
+    bound|renew)
+        ip addr replace "$ip/${mask:-24}" brd + dev "$interface"
+        for a in $(ip -4 -o addr show dev "$interface" | awk '{print $4}'); do
+            [ "$a" = "$ip/${mask:-24}" ] || ip addr del "$a" dev "$interface"
+        done
+        [ -n "$router" ] && ip route replace default via "${router%% *}" dev "$interface"
+        if [ -n "$dns" ]; then
+            { for d in $dns; do echo "nameserver $d"; done; echo "nameserver 1.1.1.1"; } > /etc/resolv.conf
+        fi
+        ;;
+    deconfig)
+        # Keep the current address: dropping it would cut off the only way in.
+        ip link set "$interface" up
+        ;;
+esac
