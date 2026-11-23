@@ -32,6 +32,7 @@ The last command should end with `wifi ok`. If the stick does not answer, see
 
 | Read this | To learn |
 |---|---|
+| [CHEATSHEET.md](CHEATSHEET.md) | One page of everyday commands |
 | [docs/device.md](docs/device.md) | What the hardware and firmware really are, and their quirks |
 | [docs/malware.md](docs/malware.md) | What was found, the evidence, and what was done about it |
 | [docs/guard.md](docs/guard.md) | How the boot guard and its automatic rollback work |

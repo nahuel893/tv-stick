@@ -98,6 +98,7 @@ within 5 minutes without a reboot.
 | `repair` on the live stick (Wi-Fi client killed and restarted, DHCP started) | Reconnected, lease obtained for the same address |
 | First automatic trial, right after a reboot | Failed: the gateway stopped answering during the handover. The guard removed the marker and rebooted into Android by itself. Cause not captured; the check was a single attempt with no diagnostics |
 | Second trial, with a check that retries for up to 40 s and logs diagnostics, entered without a reboot | Passed; marker promoted to `floor2` |
+| Cold boot (power cycle) with the permanent marker, then left running; checked 2026-11-23 | Entered floor 2 by itself; 20 h 24 min of uptime with no failure logged, 228 MB used, 50 C, SSH and HTTPS working |
 | Reboot with the permanent marker | `wifi ok` 91 s after the guard started, floor 2 up 24 s later, 754 MB available, 234 MB used, 51 C |
 
 ## What keeps running
@@ -122,7 +123,7 @@ storage mounted was not checked, not because they are known to be needed.
 
 | Question | Why it matters |
 |---|---|
-| Does it stay up for days? | Key renewal, DHCP renewal and a router restart have not happened yet under this mode |
+| Does it stay up for days? | 20 hours so far. A router restart has not happened yet under this mode |
 | Why the first automatic trial failed | It may repeat on some boots; the guard would then fall back to Android and leave diagnostics in `guard.log` |
 | Wi-Fi with the framework never started | Not needed by this design and not tested. It would save about 90 s of boot and needs the driver loaded by hand |
 | Which of the remaining services can go | Not tested one by one |
