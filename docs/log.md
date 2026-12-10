@@ -106,6 +106,7 @@ Rounds C ran under the guard's trial mode.
 | Wrote in the runbook that the TV shows an authorization prompt on `adb connect` | It does not: ADB is unauthenticated on this firmware | Check `ro.adb.secure` instead of assuming stock Android behavior |
 | Documented the kernel as 32-bit because `uname -m` printed `armv8l` | The kernel is 64-bit; the first Debian was installed as armhf and had to be redone | Read `CONFIG_ARM64` in `/proc/config.gz`; `uname -m` reflects the calling program, not the kernel |
 | Started a background loop as a subshell from `debian.sh` | `adb shell` (and the guard, until its 60 s timeout) hung waiting on it, because the subshell kept the caller's output open | Launch long-running helpers as a separate process with `setsid` and all three streams redirected |
+| `sshd` inherited the guard's restrictive umask (0007 in every login session) | A key file written with `sudo tee` was unreadable to `_apt`, and `apt update` rejected the Tailscale repository as unsigned | `debian.sh` sets `umask 022` before starting anything |
 | The corrected `/proc/meminfo` copy was created with the guard's restrictive umask | Only root could read it; `btop` as a normal user failed with "Could not get total memory size" | `chmod 644` after creating a file meant for other users |
 | The guard measured elapsed time with the wall clock | After a power loss the clock starts in 1969 and jumps to the real date; the guard saw "1795294897 s elapsed", gave up waiting for boot and never stopped the boot animation. The stick sat at 79 C | Measure intervals with `/proc/uptime`. Fixed 2026-11-22 and confirmed by the next cold boot (log: clock at 1969, then `stopped leftover boot animation`) |
 | Created `/data/local/tvstick` world-writable | A root-run script sat in a directory any app could write to, for about 12 minutes | Set mode 700 on creation |
@@ -144,6 +145,27 @@ what happens when the DHCP lease behind the static address expires, and Wi-Fi fr
 boot without the framework ever starting (here Android had already loaded the driver and
 associated). The Wi-Fi configuration with the network password is in
 `/data/local/debian/etc/wpa_supplicant/wpa_supplicant.conf`, readable by root only.
+
+## 10. Data disk, 2026-11-23
+
+The owner's 59 GB USB pendrive (a Ventoy disk, exFAT, which this kernel cannot mount) was
+wiped and formatted as one ext4 partition labelled `tvdata`, mounted on `/srv` in Debian.
+Sequential write with `fsync` measured 2.4 and then 4.7 MB/s while ext4 was still
+initialising in the background (`ext4lazyinit` running), so the settled figure may be
+higher; read was 17 MB/s before formatting. Fine for backups and collected data, too slow
+for anything write-heavy.
+
+## 11. Agents, 2026-11-23
+
+| Step | Result |
+|---|---|
+| Hermes Agent, official installer with `--skip-browser --no-playwright --skip-setup --non-interactive`, on internal storage as a dedicated user | Did not fit. 2.2 GB before finishing; `/data` reached 96% (165 MB free); the last step, a Node build of its web UI, used 639 MB of RAM. Stopped and removed. Its bundled Python 3.14 and Node (after installing `libatomic1`) do run on this kernel. Peak temperature 62 C |
+| ZeroClaw 0.9.0, static `aarch64-unknown-linux-musl` release binary, checksum verified, in `/usr/local/bin` | Starts. `self-test` passes everything that does not need configuration. Runs as user `zeroclaw` (uid 70001, group `aid_inet`, no sudo). Provider and Telegram channel not configured yet |
+
+Mistake: the Hermes trial was installed on internal storage without estimating its size
+first, although the PC install was known to take 5.1 GB. Rule: check the size of an install
+against free space before starting, and never let `/data` fill up, because Android needs it
+to boot.
 
 ## Open items
 

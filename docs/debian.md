@@ -26,6 +26,7 @@ SSH listens on port 22 and starts at boot. Login is by key only; root login is d
 |---|---|---|
 | `/data/local/debian` | Docker image `debian:trixie-slim`, `linux/arm64`, exported with `docker export` | Root filesystem |
 | `/data/local/tvstick/debian.sh` | `stick-files/debian.sh` | Mounts the chroot; `start`, `shell`, `run CMD`, `stop`, `status` |
+| Pendrive partition labelled `tvdata` (ext4, 58 GB) | | Data disk, mounted on `/srv` by `debian.sh start` when present; `/srv/nahuel` belongs to the user. Found by label, so it works whatever device name it gets. Debian does not need it to boot |
 | `/data/local/debian/etc/rc.local` | | Run once per boot inside Debian; starts `sshd`. Add other services here |
 
 The guard runs `debian.sh start` about 4 s after it starts, before Android finishes booting.

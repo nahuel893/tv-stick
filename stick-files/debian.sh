@@ -9,6 +9,11 @@
 #
 # Installed at /data/local/tvstick/debian.sh. The root filesystem is /data/local/debian.
 
+# The guard starts this script with a restrictive umask, and everything started here
+# (sshd, and through it every login session) would inherit it: files created with sudo
+# would be unreadable to service accounts such as _apt.
+umask 022
+
 R=/data/local/debian
 DPATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 STARTED=$R/run/tvstick-started
@@ -49,6 +54,18 @@ do_mount() {
 
 # Android's tools are 32-bit, and a 64-bit program started from them still reports the
 # machine as armv8l. linux64 resets that, so installers inside Debian see aarch64.
+# Optional data disk: an ext4 partition labelled "tvdata" (the USB pendrive), mounted on
+# /srv inside Debian. Found by label because the device name can change. Its absence is
+# not an error: Debian runs from internal storage.
+DATA_LABEL=tvdata
+
+data_mount() {
+    mounted "$R/srv" && return 0
+    dev=$(blkid 2>/dev/null | grep "LABEL=\"$DATA_LABEL\"" | cut -d: -f1 | head -n 1)
+    [ -n "$dev" ] || return 0
+    mount -t ext4 -o noatime,nosuid,nodev "$dev" "$R/srv"
+}
+
 inside() {
     chroot "$R" /usr/bin/linux64 /usr/bin/env -i HOME=/root TERM="${TERM:-xterm}" PATH="$DPATH" LANG=C.UTF-8 "$@"
 }
@@ -94,6 +111,7 @@ chroot_pids() {
 case "$1" in
     start)
         do_mount || exit 1
+        data_mount
         meminfo_start
         if [ ! -e "$STARTED" ]; then
             : > "$STARTED"
@@ -115,7 +133,7 @@ case "$1" in
         pids=$(chroot_pids)
         [ -n "$pids" ] && kill -9 $pids 2>/dev/null
         meminfo_stop
-        for m in run dev/shm dev/pts dev sys proc; do
+        for m in srv run dev/shm dev/pts dev sys proc; do
             mounted "$R/$m" && umount "$R/$m"
         done
         mounted "$R" && umount "$R"
